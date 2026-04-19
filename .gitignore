@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Environment Variables — NEVER commit this!
+.env
+.env.local
+.env.production
+
+# Uploaded files (generated at runtime)
+backend/uploads/
+
+# Build output
+frontend/dist/
+
+# Vite cache
+frontend/.vite/
+frontend/node_modules/.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.log
